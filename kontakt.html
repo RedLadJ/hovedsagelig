@@ -38,14 +38,20 @@
         <div class="linktree-card">
             <h2 class="page-title">Kontakt os</h2>
             <p class="hero-desc" style="margin-bottom: 30px;">Book en gratis konsultation eller stil et spørgsmål.</p>
-            <div class="contrast-oval" style="cursor: default;">📞 Telefon: +45 [Dit Nummer]</div>
+            
             <div class="contrast-oval" style="cursor: default;">✉️ Mail: kontakt@hovedsagelig.dk</div>
-            <div class="contrast-oval" style="cursor: default;">📍 Adresse: [Din Klinikadresse]</div>
-            <form action="https://formspree.io" method="POST" class="contact-form" style="margin-top: 30px;">
+            <div class="contrast-oval" style="cursor: default;">📍 Adresse: Kommer snart</div>
+            
+            <!-- Husk at indsætte dit eget Formspree-ID i action="..." herunder -->
+            <form action="https://formspree.io/f/xjyrkrwr" method="POST" class="contact-form" style="margin-top: 30px;">
                 <input type="text" name="name" placeholder="Dit navn" required>
+                <input type="tel" name="phone" placeholder="Dit telefonnummer" required>
                 <input type="email" name="_replyto" placeholder="Din e-mailadresse" required>
                 <textarea name="message" rows="4" placeholder="Skriv din besked her..." required></textarea>
-                <button type="submit" class="submit-btn" style="background-color: #bba06b; color: #ffffff;">Send besked</button>
+                
+                <button type="submit" class="cta-button" style="width: 100%; background-color: #bba06b; color: #ffffff; border: none; cursor: pointer; font-family: inherit;">
+                    Send besked
+                </button>
             </form>
         </div>
     </main>
@@ -61,7 +67,7 @@
     <footer class="site-footer">
         <div class="footer-container">
             <p>&copy; 2026 hovedsagelig. Alle rettigheder forbeholdes.</p>
-            <p class="footer-cvr">CVR-nr: [Dit 123456789]</p>
+            <p class="footer-cvr">CVR-nr: Endnu ikke etableret</p>
             <div class="footer-links">
                 <a href="handelsbetingelser">Handelsbetingelser</a>
                 <a href="privatlivspolitik">Privatlivspolitik</a>

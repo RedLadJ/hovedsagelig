@@ -33,35 +33,73 @@
         </div>
     </nav>
 
-    <!-- Galleri med 2x2 bokse opdelt i Før og Efter -->
+    <!-- Galleri med 3 sessioner (12 billedpladser i alt: 2x2 pr. session) -->
     <main class="page-section">
-        <div class="linktree-card" style="max-width: 750px;">
+        <div class="linktree-card" style="max-width: 800px;">
             <h2 class="page-title">Før & Efter Resultater</h2>
-            <p class="hero-desc" style="margin-bottom: 30px;">Et indblik i vores arbejde med scalp micropigmentation og density work.</p>
+            <p class="hero-desc" style="margin-bottom: 30px;">Et indblik i vores arbejde med scalp micropigmentation.</p>
             
-            <div class="gallery-grid">
+            <div class="gallery-grid" style="display: flex; flex-direction: column; gap: 40px;">
                 
-                <!-- SEKTION 1: SMP BEHANDLING -->
+                <!-- SESSION 1: MED FØR/EFTER-BOKSE FOROVEN OG 4 BILLEDER -->
                 <div class="gallery-item">
-                    <div class="sub-gallery-grid">
-                        <div class="image-placeholder">Før</div>
-                        <div class="image-placeholder">Efter</div>
+                    
+    		<!-- De 2 nye bokse foroven -->
+  		  <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 15px;">
+     		   <div class="contrast-oval" style="cursor: default; text-align: center; margin: 0; padding: 12px 10px;">Før</div>
+     		   <div class="contrast-oval" style="cursor: default; text-align: center; margin: 0; padding: 12px 10px;">Efter</div>
+    </div>
+
+                    <!-- Billedgitter (2x2) -->
+                    <div class="sub-gallery-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                        <img src="foer1.jpg" alt="Session 1 - Før (Forfra)" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 10px;">
+                        <img src="efter1.jpg" alt="Session 1 - Efter (Forfra)" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 10px;">
+                        <img src="foer2.jpg" alt="Session 1 - Før (Bagfra)" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 10px;">
+                        <img src="efter2.jpg" alt="Session 1 - Efter (Bagfra)" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 10px;">
                     </div>
-                    <div class="contrast-oval" style="cursor: default; text-align: center; margin-bottom: 0;">SMP Behandling</div>
+
+                    <!-- Boks forneden -->
+                    <div class="contrast-oval" style="cursor: default; text-align: center; margin-top: 15px; margin-bottom: 0;">SMP Behandling Session 1</div>
                 </div>
 
-                <!-- SEKTION 2: DENSITY WORK -->
+                <!-- SESSION 2: PLACEHOLDERS (4 stk.) -->
                 <div class="gallery-item">
-                    <div class="sub-gallery-grid">
-                        <div class="image-placeholder">Før</div>
-                        <div class="image-placeholder">Efter</div>
+                    <div class="sub-gallery-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                        <div class="image-placeholder" style="min-height: 180px;">Før (Forfra)</div>
+                        <div class="image-placeholder" style="min-height: 180px;">Efter (Forfra)</div>
+                        <div class="image-placeholder" style="min-height: 180px;">Før (Bagfra)</div>
+                        <div class="image-placeholder" style="min-height: 180px;">Efter (Bagfra)</div>
                     </div>
-                    <div class="contrast-oval" style="cursor: default; text-align: center; margin-bottom: 0;">Density Work</div>
+                    <div class="contrast-oval" style="cursor: default; text-align: center; margin-top: 15px; margin-bottom: 0;">SMP Behandling Session 2</div>
+                </div>
+
+                <!-- SESSION 3: PLACEHOLDERS (4 stk.) -->
+                <div class="gallery-item">
+                    <div class="sub-gallery-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                        <div class="image-placeholder" style="min-height: 180px;">Før (Forfra)</div>
+                        <div class="image-placeholder" style="min-height: 180px;">Efter (Forfra)</div>
+                        <div class="image-placeholder" style="min-height: 180px;">Før (Bagfra)</div>
+                        <div class="image-placeholder" style="min-height: 180px;">Efter (Bagfra)</div>
+                    </div>
+                    <div class="contrast-oval" style="cursor: default; text-align: center; margin-top: 15px; margin-bottom: 0;">SMP Behandling Session 3</div>
                 </div>
 
             </div>
         </div>
     </main>
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+            document.querySelector('.mobile-menu-btn').classList.toggle('active');
+        }
+    </script>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+            document.querySelector('.mobile-menu-btn').classList.toggle('active');
+        }
+    </script>
 
     <script>
         function toggleMenu() {
@@ -73,7 +111,7 @@
     <footer class="site-footer">
         <div class="footer-container">
             <p>&copy; 2026 hovedsagelig. Alle rettigheder forbeholdes.</p>
-            <p class="footer-cvr">CVR-nr: [Dit 123456789]</p>
+            <p class="footer-cvr">CVR-nr: Endnu ikke etableret</p>
             <div class="footer-links">
                 <a href="handelsbetingelser">Handelsbetingelser</a>
                 <a href="privatlivspolitik">Privatlivspolitik</a>
