@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Galleri | Hovedsagelig</title>
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link href="https://googleapis.com" rel="stylesheet">
 </head>
 <body>
 
@@ -33,7 +34,7 @@
         </div>
     </nav>
 
-    <!-- Galleri med 3 sessioner (12 billedpladser i alt: 2x2 pr. session) -->
+    <!-- Galleri med 3 sessioner (2x2 pr. session) -->
     <main class="page-section">
         <div class="linktree-card" style="max-width: 800px;">
             <h2 class="page-title">Før & Efter Resultater</h2>
@@ -43,14 +44,11 @@
                 
                 <!-- SESSION 1: MED FØR/EFTER-BOKSE FOROVEN OG 4 BILLEDER -->
                 <div class="gallery-item">
-                    
-    		<!-- De 2 nye bokse foroven -->
-  		  <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 15px;">
-     		   <div class="contrast-oval" style="cursor: default; text-align: center; margin: 0; padding: 12px 10px;">Før</div>
-     		   <div class="contrast-oval" style="cursor: default; text-align: center; margin: 0; padding: 12px 10px;">Efter</div>
-    </div>
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 15px;">
+                        <div class="contrast-oval" style="cursor: default; text-align: center; margin: 0; padding: 12px 10px;">Før</div>
+                        <div class="contrast-oval" style="cursor: default; text-align: center; margin: 0; padding: 12px 10px;">Efter</div>
+                    </div>
 
-                    <!-- Billedgitter (2x2) -->
                     <div class="sub-gallery-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
                         <img src="foer1.jpg" alt="Session 1 - Før (Forfra)" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 10px;">
                         <img src="efter1.jpg" alt="Session 1 - Efter (Forfra)" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 10px;">
@@ -58,48 +56,36 @@
                         <img src="efter2.jpg" alt="Session 1 - Efter (Bagfra)" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 10px;">
                     </div>
 
-                    <!-- Boks forneden -->
                     <div class="contrast-oval" style="cursor: default; text-align: center; margin-top: 15px; margin-bottom: 0;">SMP Behandling Session 1</div>
                 </div>
 
-                <!-- SESSION 2: PLACEHOLDERS (4 stk.) -->
+                <!-- SESSION 2: 4 BILLEDER UDEN FØR/EFTER FOROVEN -->
                 <div class="gallery-item">
                     <div class="sub-gallery-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
-                        <div class="image-placeholder" style="min-height: 180px;">Før (Forfra)</div>
-                        <div class="image-placeholder" style="min-height: 180px;">Efter (Forfra)</div>
-                        <div class="image-placeholder" style="min-height: 180px;">Før (Bagfra)</div>
-                        <div class="image-placeholder" style="min-height: 180px;">Efter (Bagfra)</div>
+                        <img src="efter ses2 forfra.jpg" alt="Session 2 - Billede 1" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 10px;">
+                        <img src="efter ses2 bagfra.jpg" alt="Session 2 - Billede 2" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 10px;">
+                        <img src="ex1.jpg" alt="Session 2 - Billede 3" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 10px;">
+                        <img src="ex2.jpg" alt="Session 2 - Billede 4" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 10px;">
                     </div>
+
                     <div class="contrast-oval" style="cursor: default; text-align: center; margin-top: 15px; margin-bottom: 0;">SMP Behandling Session 2</div>
                 </div>
 
-                <!-- SESSION 3: PLACEHOLDERS (4 stk.) -->
+                <!-- SESSION 3: 4 PLACEHOLDERS UDEN FØR/EFTER FOROVEN -->
                 <div class="gallery-item">
                     <div class="sub-gallery-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
-                        <div class="image-placeholder" style="min-height: 180px;">Før (Forfra)</div>
-                        <div class="image-placeholder" style="min-height: 180px;">Efter (Forfra)</div>
-                        <div class="image-placeholder" style="min-height: 180px;">Før (Bagfra)</div>
-                        <div class="image-placeholder" style="min-height: 180px;">Efter (Bagfra)</div>
+                        <div class="image-placeholder" style="height: auto; aspect-ratio: 3 / 4; border-radius: 10px;">Billede 1</div>
+                        <div class="image-placeholder" style="height: auto; aspect-ratio: 3 / 4; border-radius: 10px;">Billede 2</div>
+                        <div class="image-placeholder" style="height: auto; aspect-ratio: 3 / 4; border-radius: 10px;">Billede 3</div>
+                        <div class="image-placeholder" style="height: auto; aspect-ratio: 3 / 4; border-radius: 10px;">Billede 4</div>
                     </div>
+
                     <div class="contrast-oval" style="cursor: default; text-align: center; margin-top: 15px; margin-bottom: 0;">SMP Behandling Session 3</div>
                 </div>
 
             </div>
         </div>
     </main>
-    <script>
-        function toggleMenu() {
-            document.getElementById('navLinks').classList.toggle('active');
-            document.querySelector('.mobile-menu-btn').classList.toggle('active');
-        }
-    </script>
-
-    <script>
-        function toggleMenu() {
-            document.getElementById('navLinks').classList.toggle('active');
-            document.querySelector('.mobile-menu-btn').classList.toggle('active');
-        }
-    </script>
 
     <script>
         function toggleMenu() {
